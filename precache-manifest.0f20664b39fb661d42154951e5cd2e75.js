@@ -1,10 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "f14e1768bfb79d9cc57dda3699308202",
+    "revision": "f39f2bf1bbc097dc08a8c5de52846da5",
     "url": "/index.html"
   },
   {
-    "revision": "4b5bce8b7d2416b12b1f",
+    "revision": "e0eb066bb15f5da4c627",
     "url": "/static/css/main.8c4a5140.chunk.css"
   },
   {
@@ -16,8 +16,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/js/2.93aa1727.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "4b5bce8b7d2416b12b1f",
-    "url": "/static/js/main.ebc2cf1c.chunk.js"
+    "revision": "e0eb066bb15f5da4c627",
+    "url": "/static/js/main.27c05f6e.chunk.js"
   },
   {
     "revision": "bab77f91a0c24a16bb0f",
@@ -36,7 +36,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/logo.7939f7ae.png"
   },
   {
-    "revision": "5fdf07961906b4dccadbb0f81775ca5e",
-    "url": "/static/media/prayer-timetable.5fdf0796.jpeg"
+    "revision": "721b6b722f32047c1034ecc37a32bf0d",
+    "url": "/static/media/prayer-timetable.721b6b72.jpeg"
   }
 ]);
