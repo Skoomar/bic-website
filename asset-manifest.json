@@ -1,26 +1,26 @@
 {
   "files": {
     "main.css": "/static/css/main.8c4a5140.chunk.css",
-    "main.js": "/static/js/main.0a0080fd.chunk.js",
-    "main.js.map": "/static/js/main.0a0080fd.chunk.js.map",
+    "main.js": "/static/js/main.ec5bcaab.chunk.js",
+    "main.js.map": "/static/js/main.ec5bcaab.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.46b484da.js",
     "runtime-main.js.map": "/static/js/runtime-main.46b484da.js.map",
     "static/js/2.93aa1727.chunk.js": "/static/js/2.93aa1727.chunk.js",
     "static/js/2.93aa1727.chunk.js.map": "/static/js/2.93aa1727.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.bbbfcbeda71a0b3bc9df180cf98fa648.js": "/precache-manifest.bbbfcbeda71a0b3bc9df180cf98fa648.js",
+    "precache-manifest.6565085811c04f1d5775a64bc351296f.js": "/precache-manifest.6565085811c04f1d5775a64bc351296f.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.8c4a5140.chunk.css.map": "/static/css/main.8c4a5140.chunk.css.map",
     "static/js/2.93aa1727.chunk.js.LICENSE.txt": "/static/js/2.93aa1727.chunk.js.LICENSE.txt",
     "static/media/App.css": "/static/media/blue-bg.bd2f834c.png",
     "static/media/header-logo.png": "/static/media/header-logo.13e9e2dd.png",
     "static/media/logo.png": "/static/media/logo.7939f7ae.png",
-    "static/media/prayer-timetable.jpeg": "/static/media/prayer-timetable.b95a72c5.jpeg"
+    "static/media/prayer-timetable.jpeg": "/static/media/prayer-timetable.dc3cb152.jpeg"
   },
   "entrypoints": [
     "static/js/runtime-main.46b484da.js",
     "static/js/2.93aa1727.chunk.js",
     "static/css/main.8c4a5140.chunk.css",
-    "static/js/main.0a0080fd.chunk.js"
+    "static/js/main.ec5bcaab.chunk.js"
   ]
 }
